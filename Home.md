@@ -19,9 +19,9 @@
 |대답!|외않되?!|어?!|코딩!|
 
 ## 🧑‍💼기획 자료
-- [기획서]()
+- [기획서](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [백로그](https://docs.google.com/spreadsheets/d/1KVBNwbheq97Yrk4VFa7es3bmFYmIl9jYQjq5DxkvjUw/edit#gid=0)
-- [프로토타입]()
+- [프로토타입](https://www.figma.com/file/CwMHI0klAt2iZn2Emv1xuh/web31?node-id=0%3A1)
 
 ## 🤝그라운드 룰
 - [규칙](https://github.com/boostcampwm-2022/web31/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
