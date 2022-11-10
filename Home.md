@@ -36,9 +36,10 @@
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
 |1|Day01|Day02|Day03|Day04|Day05|
-|1|Day01|Day02|Day03|Day04|Day05|
-|1|Day01|Day02|Day03|Day04|Day05|
-|1|Day01|Day02|Day03|Day04|Day05|
-|1|Day01|Day02|Day03|Day04|Day05|
+|2|Day01|Day02|Day03|Day04|Day05|
+|3|Day01|Day02|Day03|Day04|Day05|
+|4|Day01|Day02|Day03|Day04|Day05|
+|5|Day01|Day02|Day03|Day04|Day05|
+|6|Day01|Day02|Day03|Day04|Day05|
 
 
