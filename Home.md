@@ -1,4 +1,44 @@
-Welcome to the web31 wiki!
+# CamperRank
+
+> *라이브 코딩 면접을 준비하는데 어려움이 있었습니다. <br/> 팀 단위로 진행되는 알고리즘 문제 풀이 대회를 준비하는데 어려움이 있었습니다. <br/> 그런 어려움을…*
+<br/><br/>개발 기간: 2022.11.07 ~ 2022.12.16
+> 
+
+## 프로젝트 소개
+
+코딩테스트 연습/학습 플랫폼 CamperRank 입니다!
+
+팀 단위로 진행되는 코딩 테스트나 대회를 연습할 수 있습니다!
+
+라이브 코딩을 연습해 볼 수 있습니다!
+
+## Team 요구르트
+|J083_박세현|J101_서혜민|J153_이재권|J194_조진우|
+|---|---|---|---|
+|<img src="https://user-images.githubusercontent.com/46220202/200989306-054bb7c9-ff16-4258-a146-ce1cd6baac12.PNG" width="180">|<img src="https://user-images.githubusercontent.com/75344562/200989394-68ff559e-ce85-46b7-ae8c-4d9ea0d6e5f6.png" width="180">|<img src="https://user-images.githubusercontent.com/62196278/200988892-86c0d6bf-4daa-46b7-a429-1d857b1003d8.jpg" width="180">|<img src="https://user-images.githubusercontent.com/56079377/200989077-7aacef03-2b3a-4b56-b0b3-866ee07f0e79.jpg" width="180">
+|대답!|외않되?!|어?!|코딩!|
 
 
-[그라운드 룰](https://github.com/boostcampwm-2022/web31/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+## 그라운드 룰
+- [규칙](https://github.com/boostcampwm-2022/web31/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [프로젝트 관리 전략]()
+- [코딩 컨벤션]()
+
+## 릴리즈 버전 히스토리
+
+## 데모 발표 자료
+
+## 기술 공유
+
+## 팀 내 학습 포스트
+
+## 데일리 스크럼
+|Week|월|화|수|목|금|
+|---|---|---|---|---|---|
+|1|Day01|Day02|Day03|Day04|Day05|
+|1|Day01|Day02|Day03|Day04|Day05|
+|1|Day01|Day02|Day03|Day04|Day05|
+|1|Day01|Day02|Day03|Day04|Day05|
+|1|Day01|Day02|Day03|Day04|Day05|
+
+
