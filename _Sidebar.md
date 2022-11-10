@@ -1,6 +1,6 @@
 # CamperRank
 # 🧑‍💼기획 자료
-- [기획서]()
+- [기획서](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [백로그](https://docs.google.com/spreadsheets/d/1KVBNwbheq97Yrk4VFa7es3bmFYmIl9jYQjq5DxkvjUw/edit?usp=sharing)
 - [프로토타입]()
 - [API]()
