@@ -11,7 +11,7 @@
 - [프로젝트 관리 전략]()
 - [프로젝트 구조 및 계획]()
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
+- [깃허브 템플릿](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%85%9C%ED%94%8C%EB%A6%BF)
 ## 트러블 슈팅
 - []()
 
