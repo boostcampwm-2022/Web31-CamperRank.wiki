@@ -26,10 +26,9 @@
 ## 🤝그라운드 룰
 - [규칙](https://github.com/boostcampwm-2022/web31/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [프로젝트 관리 전략]()
-- [코딩 컨벤션]()
+- [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🧑‍🏫데모 발표 자료 및 기술 공유
-- [Week1]()
 - [Week2]()
 - [Week3]()
 - [Week4]()
