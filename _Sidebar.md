@@ -1,6 +1,6 @@
 # CamperRank
 # 🧑‍💼기획 자료
-- [기획서](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [Team Documents](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [백로그](https://docs.google.com/spreadsheets/d/1KVBNwbheq97Yrk4VFa7es3bmFYmIl9jYQjq5DxkvjUw/edit?usp=sharing)
 - [프로토타입](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B8%B0%ED%9A%8D)
 - [API]()
@@ -12,6 +12,7 @@
 - [프로젝트 구조 및 계획]()
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃허브 템플릿](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%85%9C%ED%94%8C%EB%A6%BF)
+
 ## 트러블 슈팅
 - []()
 
@@ -89,7 +90,7 @@
 </details>
 
 ## 발표자료
-- [기획 발표]()
+- [기획 발표](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C)
 - [2주차 데모 발표]()
 - [3주차 데모 발표]()
 - [4주차 데모 발표]()
