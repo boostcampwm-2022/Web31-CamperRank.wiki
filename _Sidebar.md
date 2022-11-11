@@ -7,8 +7,8 @@
 - [ERD]()
 
 ## 🤝Rules
-- [규칙](https://github.com/boostcampwm-2022/web31/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [프로젝트 관리 전략]()
+- [그라운드 룰](https://github.com/boostcampwm-2022/web31/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [프로젝트 관리 전략](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5)
 - [프로젝트 구조 및 계획]()
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃허브 템플릿](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%85%9C%ED%94%8C%EB%A6%BF)
