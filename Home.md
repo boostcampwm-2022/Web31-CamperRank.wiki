@@ -65,7 +65,7 @@
 ## 📅데일리 스크럼
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
-|1|[Day01](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day01)|[Day02](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day02)|[Day03](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day03)|[Day04](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day04)|[Day05]()|
+|1|[Day01](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day01)|[Day02](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day02)|[Day03](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day03)|[Day04](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day04)|[Day05](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week01-Day05)|
 |2|[Day01]()|[Day02]()|[Day03]()|[Day04]()|[Day05]()|
 |3|[Day01]()|[Day02]()|[Day03]()|[Day04]()|[Day05]()|
 |4|[Day01]()|[Day02]()|[Day03]()|[Day04]()|[Day05]()|
