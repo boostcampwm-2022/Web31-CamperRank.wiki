@@ -52,7 +52,7 @@
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🧑‍🏫데모 발표 자료 및 기술 공유
-- [Week2]()
+- [Week2](https://docs.google.com/presentation/d/1Wb6c1Ity54a6i9TsO08Kr4YPTwAD-4QwJMvFKr_3T38/edit#slide=id.p)
 - [Week3]()
 - [Week4]()
 - [Week5]()
