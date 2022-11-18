@@ -90,7 +90,7 @@
 
 ## 발표자료
 - [기획 발표](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C)
-- [2주차 데모 발표]()
+- [2주차 데모 발표](https://docs.google.com/presentation/d/1Wb6c1Ity54a6i9TsO08Kr4YPTwAD-4QwJMvFKr_3T38/edit#slide=id.p)
 - [3주차 데모 발표]()
 - [4주차 데모 발표]()
 - [5주차 데모 발표]()
