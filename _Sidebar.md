@@ -89,8 +89,8 @@
 - [기획 발표](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C)
 - [2주차 데모 발표](https://docs.google.com/presentation/d/1Wb6c1Ity54a6i9TsO08Kr4YPTwAD-4QwJMvFKr_3T38/edit#slide=id.p)
 - [3주차 데모 발표](https://daepoid.notion.site/3-51979ffc6b6d41a8b169bee5726f5294)
-- [4주차 데모 발표]()
-- [5주차 데모 발표]()
+- [4주차 데모 발표](https://daepoid.notion.site/4-6fc1157447f742c4a37cf8b148b64c05)
+- [5주차 데모 발표](https://daepoid.notion.site/5-3e8e725d9c5943cab7e1638558b02712)
 - [최종 발표]()
 
 ## 멘토링
@@ -106,5 +106,5 @@
 - [2주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [3주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [4주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
-- [5주차 회고]()
+- [5주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [6주차 회고]()
