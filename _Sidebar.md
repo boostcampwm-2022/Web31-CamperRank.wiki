@@ -17,7 +17,7 @@
 - []()
 
 ## 학습 정리
-- [실시간 회의 서비스를 지탱하는 기술](https://mint-restaurant-d0a.notion.site/a3026c85cc2d41b1b5abe25ce230771a)
+- [실시간 회의 서비스에 사용되는 기술](https://mint-restaurant-d0a.notion.site/a3026c85cc2d41b1b5abe25ce230771a)
 
 ## 스프린트
 - [2주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
