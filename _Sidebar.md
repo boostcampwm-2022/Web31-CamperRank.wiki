@@ -9,7 +9,6 @@
 ## 🤝규칙
 - [그라운드 룰](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [프로젝트 관리 전략](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5)
-- [프로젝트 구조 및 계획]()
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃허브 템플릿](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
@@ -24,7 +23,7 @@
 - [3주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [4주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [5주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
-- [6주차 스프린트]()
+- [6주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 ## 데일리 스크럼
 
@@ -45,7 +44,7 @@
 - [2일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week02-Day02)
 - [3일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week02-Day03)
 - [4일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week02-Day04)
-- [5일차 스크럼]()
+
 </details>
 
 <details markdown="1">
@@ -54,7 +53,7 @@
 - [2일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week03-Day02)
 - [3일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week03-Day03)
 - [4일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week03-Day04)
-- [5일차 스크럼]()
+
 </details>
 
 <details markdown="1">
@@ -63,7 +62,7 @@
 - [2일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week04-Day02)
 - [3일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week04-Day03)
 - [4일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week04-Day04)
-- [5일차 스크럼]()
+
 </details>
 
 <details markdown="1">
@@ -72,17 +71,16 @@
 - [2일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week05-Day02)
 - [3일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week05-Day03)
 - [4일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week05-Day04)
-- [5일차 스크럼]()
+
 </details>
 
 <details markdown="1">
 <summary>6주차</summary>
 
-- [1일차 스크럼]()
 - [2일차 스크럼]()
 - [3일차 스크럼]()
 - [4일차 스크럼]()
-- [5일차 스크럼]()
+
 </details>
 
 ## 발표자료
@@ -93,13 +91,6 @@
 - [5주차 데모 발표](https://daepoid.notion.site/5-3e8e725d9c5943cab7e1638558b02712)
 - [최종 발표]()
 
-## 멘토링
-- [1주차 멘토링]()
-- [2주차 멘토링]()
-- [3주차 멘토링]()
-- [4주차 멘토링]()
-- [5주차 멘토링]()
-- [6주차 멘토링]()
 
 ## 회고
 - [1주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
