@@ -77,7 +77,7 @@
 <details markdown="1">
 <summary>6주차</summary>
 
-- [2일차 스크럼]()
+- [2일차 스크럼](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Week06-Day02)
 - [3일차 스크럼]()
 - [4일차 스크럼]()
 
