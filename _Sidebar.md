@@ -90,7 +90,7 @@
 - [실시간 회의 서비스에 사용되는 기술](https://velog.io/@greeeedy/%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%9A%8C%EC%9D%98-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC-%EC%A7%80%ED%83%B1%ED%95%98%EB%8A%94-%EA%B8%B0%EC%88%A0)
 
 ## 트러블 슈팅
-- [라이트 하우스]()
+- [라이트 하우스 측정 불가 문제](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%95%98%EC%9A%B0%EC%8A%A4-%EC%B8%A1%EC%A0%95-%EB%B6%88%EA%B0%80-%EC%98%A4%EB%A5%98)
 - [Socket.IO와 Nginx]()
 
 ## 회고
