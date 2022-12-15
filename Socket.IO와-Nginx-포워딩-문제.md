@@ -3,12 +3,12 @@
 
 # 원인
 
-Socket.IO 클라이언트에서 io로 연결을 생성할 때, default로 socket.io라는 path가 붙는다.
-우리는 따로 정했던 주소를 설정하여 Socket.IO 클라이언트와 Nginx에 적용하였다. 
-따라서 위 사항을 간과하여 Nginx가 해당 경로로 오는 요청을 포워딩하지 않는 상태였다.
+Socket.IO 클라이언트에서 io로 연결을 생성할 때, default로 socket.io라는 path가 붙는다.<br>
+우리는 따로 정했던 주소를 설정하여 Socket.IO 클라이언트와 Nginx에 적용하였다.<br>
+따라서 위 사항을 간과하여 Nginx가 해당 경로로 오는 요청을 포워딩하지 않는 상태였다.<br>
 또 https에서는 secure 옵션을 추가해주어야 한다.
 
 # 해결
 
-socket.io에 대해 시그널링 서버로 포워딩될 수 있도록 설정하였다.
+socket.io에 대해 시그널링 서버로 포워딩될 수 있도록 설정하였다.<br>
 옵션을 추가하였다.
