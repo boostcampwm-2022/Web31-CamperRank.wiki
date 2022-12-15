@@ -85,6 +85,9 @@
 - [5주차 데모 발표](https://daepoid.notion.site/5-3e8e725d9c5943cab7e1638558b02712)
 - [최종 발표]()
 
+## 기술 정리
+- [캐싱과 gzip으로 페이지 성능 최적화하기](https://velog.io/@greeeedy/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0)
+- [실시간 회의 서비스에 사용되는 기술](https://velog.io/@greeeedy/%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%9A%8C%EC%9D%98-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC-%EC%A7%80%ED%83%B1%ED%95%98%EB%8A%94-%EA%B8%B0%EC%88%A0)
 
 ## 회고
 - [1주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
