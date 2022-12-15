@@ -12,12 +12,6 @@
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%ED%8C%80-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃허브 템플릿](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
-## 트러블 슈팅
-- []()
-
-## 학습 정리
-- []()
-
 ## 스프린트
 - [2주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [3주차 스프린트](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
