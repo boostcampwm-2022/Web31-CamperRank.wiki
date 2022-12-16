@@ -91,7 +91,7 @@
 
 ## 트러블 슈팅
 - [라이트 하우스 측정 불가 문제](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%95%98%EC%9A%B0%EC%8A%A4-%EC%B8%A1%EC%A0%95-%EB%B6%88%EA%B0%80-%EC%98%A4%EB%A5%98)
-- [Socket.IO와 Nginx 포워딩 문제]()
+- [Socket.IO와 Nginx 포워딩 문제](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/Socket.IO%EC%99%80-Nginx-%ED%8F%AC%EC%9B%8C%EB%94%A9-%EB%AC%B8%EC%A0%9C)
 
 ## 회고
 - [1주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
