@@ -83,7 +83,7 @@
 - [3주차 데모 발표](https://daepoid.notion.site/3-51979ffc6b6d41a8b169bee5726f5294)
 - [4주차 데모 발표](https://daepoid.notion.site/4-6fc1157447f742c4a37cf8b148b64c05)
 - [5주차 데모 발표](https://daepoid.notion.site/5-3e8e725d9c5943cab7e1638558b02712)
-- [최종 발표]()
+- [최종 발표](https://docs.google.com/presentation/d/1nGQvKpoJhrtadUk0EoYwB5Ee5gyKB0hyUgy9ilcAX50/edit?usp=sharing)
 
 ## 기술 정리
 - [캐싱과 gzip으로 페이지 성능 최적화하기](https://velog.io/@greeeedy/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0)
@@ -99,4 +99,4 @@
 - [3주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [4주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [5주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
-- [6주차 회고]()
+- [6주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
