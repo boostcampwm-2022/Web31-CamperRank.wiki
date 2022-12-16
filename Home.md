@@ -54,9 +54,9 @@
 ## 🧑‍🏫데모 발표 자료 및 기술 공유
 - [Week2](https://docs.google.com/presentation/d/1Wb6c1Ity54a6i9TsO08Kr4YPTwAD-4QwJMvFKr_3T38/edit#slide=id.p)
 - [Week3](https://daepoid.notion.site/3-51979ffc6b6d41a8b169bee5726f5294)
-- [Week4]()
-- [Week5]()
-- [Week6]()
+- [Week4](https://daepoid.notion.site/4-6fc1157447f742c4a37cf8b148b64c05)
+- [Week5](https://daepoid.notion.site/5-3e8e725d9c5943cab7e1638558b02712)
+- [Week6](https://docs.google.com/presentation/d/1nGQvKpoJhrtadUk0EoYwB5Ee5gyKB0hyUgy9ilcAX50/edit?usp=sharing)
 
 ## 📘피어세션 및 회고
 - [1주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
@@ -64,7 +64,7 @@
 - [3주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [4주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [5주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
-- [6주차 회고]()
+- [6주차 회고](https://github.com/boostcampwm-2022/Web31-CamperRank/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
 ## 📚팀 내 학습 정리
 
